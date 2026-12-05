@@ -55,7 +55,7 @@ def principal():
             else:
                 fila.append("")
         filas_tabla.append(fila)
-    guardar_tabla_markdown("p1_diferencias_divididas.md",
+    guardar_tabla_csv("p1_diferencias_divididas.csv",
                            ["t [h]", "f[xi]", "orden 1", "orden 2", "orden 3", "orden 4"], filas_tabla)
 
     # Inciso 2

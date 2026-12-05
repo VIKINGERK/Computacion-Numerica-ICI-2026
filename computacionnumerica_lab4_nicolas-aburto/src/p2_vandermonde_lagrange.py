@@ -71,7 +71,7 @@ def principal():
     nombres_coeficientes = ["a3", "a2", "a1", "a0"]
     for indice in range(4):
         print(f"coeficiente_{nombres_coeficientes[indice]}: {coeficientes_cubico[indice]:.4f}")
-    guardar_tabla_markdown("p2_vandermonde.md", ["t^3", "t^2", "t", "1", "Q [m3/s]"],
+    guardar_tabla_csv("p2_vandermonde.csv", ["t^3", "t^2", "t", "1", "Q [m3/s]"],
                            [matriz_vandermonde[i] + [lista_caudal_cubico[i]] for i in range(4)])
 
     # Inciso 2
