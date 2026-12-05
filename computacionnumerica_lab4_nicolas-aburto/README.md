@@ -10,7 +10,7 @@ Datos: lluvia acumulada en Talca (ERA5, `data/lluvia_talca.csv`) y caudal medio 
 ```
 data/       lluvia_talca.csv, caudal_maule.csv
 src/        p1..p5 (un script por pregunta) + utilidades.py (lectura de CSV y tablas)
-results/    tablas generadas en Markdown
+results/    tablas generadas en csv
 informe.md  respuestas
 ```
 
