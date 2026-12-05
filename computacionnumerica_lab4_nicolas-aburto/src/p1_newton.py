@@ -1,5 +1,5 @@
 import numpy
-from utilidades import leer_lluvia, guardar_tabla_markdown
+from utilidades import leer_lluvia, guardar_tabla_csv
 
 
 def construir_tabla_diferencias_divididas(lista_nodos, lista_valores):

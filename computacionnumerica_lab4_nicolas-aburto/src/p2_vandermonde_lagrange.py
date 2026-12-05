@@ -1,5 +1,5 @@
 import math
-from utilidades import leer_caudal, guardar_tabla_markdown
+from utilidades import leer_caudal, guardar_tabla_csv
 
 
 def resolver_sistema_gauss(matriz_coeficientes, vector_terminos):
